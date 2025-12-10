@@ -1,0 +1,11 @@
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.csproj.AssemblyReference.cache
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.Form1.resources
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.Properties.Resources.resources
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\RadimCarRentalSystem.UI.Controls.DashboardControl.resources
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.csproj.GenerateResource.cache
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.AssemblyInfoInputs.cache
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.AssemblyInfo.cs
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.csproj.CoreCompileInputs.cache
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.UI.Bookings.BookingAddForm.resources
+C:\Users\lovro\source\repos\CarRentalSystem\obj\Debug\net8.0-windows\CarRentalSystem.UI.Bookings.BookingReturnForm.resources
