@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\BookingAddForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\BookingReturnForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\CarEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\CarsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Controls\DashboardControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI\CustomerEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\CustomersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\DashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\LocationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\LocationsListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\NotificationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\RentalsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\ReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\RoleManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\UsersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\VehicleInspectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>
